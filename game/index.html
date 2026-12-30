@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frostbutton Curling Club</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #081222;
+    overflow: hidden;
+    font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  }
+  #stage {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(1200px 700px at 50% 38%, #14304f 0%, #081222 70%);
+  }
+  canvas#rink {
+    width: min(100vw, calc(100vh * 16 / 9));
+    aspect-ratio: 16 / 9;
+    display: block;
+    cursor: crosshair;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="rink" width="1280" height="720"
+    aria-label="Frostbutton Curling Club: a top-down curling game. Mouse aims, A and D pick the curl, hold Space to set the weight and release to deliver, hold the mouse and scrub to sweep."></canvas>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
